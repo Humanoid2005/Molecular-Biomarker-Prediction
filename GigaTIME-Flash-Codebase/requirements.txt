@@ -1,0 +1,16 @@
+# Training and ROIs
+torch>=2.3
+numpy
+pandas
+scikit-learn
+scipy
+tqdm
+shapely>=2.0
+# Patch extraction, GigaTIME-flash embedding and NAS access (utils/)
+timm
+torchvision
+Pillow
+h5py
+opencv-python
+openslide-python
+smbprotocol
